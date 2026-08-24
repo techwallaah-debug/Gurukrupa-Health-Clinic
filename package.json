@@ -1,0 +1,23 @@
+{
+  "name": "gurukrupa-health-clinic",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://localhost:26831/techwallaah-debug/Gurukrupa-Health-Clinic"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.5.4",
+    "cssnano": "^8.0.8",
+    "html-minifier-terser": "^7.2.0",
+    "postcss": "^8.5.26",
+    "tailwindcss": "^4.3.3"
+  }
+}
