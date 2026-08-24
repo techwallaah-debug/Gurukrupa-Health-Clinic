@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gurukrupa Health Clinic | Advance Homoeopathy & Skin Clinic | Family Physician Pune</title>
+    <meta name="description" content="Gurukrupa Health Clinic in Wadgaon Sheri, Pune led by Dr. Sangam Mathapati. 5.0 Star Rated Clinic offering Advanced Homoeopathy, Cosmetology, Family Medicine & Diagnostics.">
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            sky: '#0284c7',      /* Sky Blue Primary */
+                            skyLight: '#e0f2fe',
+                            skyDark: '#0369a1',
+                            green: '#059669',    /* Healing Emerald Green */
+                            greenLight: '#ecfdf5',
+                            greenDark: '#065f46',
+                            red: '#dc2626',      /* Urgent/Accent Crimson */
+                            redLight: '#fef2f2',
+                            slate: '#0f172a',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -5px rgba(2, 132, 199, 0.08), 0 8px 16px -6px rgba(5, 150, 105, 0.05)',
+                        'elevated': '0 20px 40px -15px rgba(2, 132, 199, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-pattern {
+            background-color: #f8fafc;
+            background-image: radial-gradient(#bae6fd 0.75px, transparent 0.75px), radial-gradient(#d1fae5 0.75px, #f8fafc 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #0284c7 0%, #059669 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .badge-pulse {
+            animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse-ring {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: .7; transform: scale(1.08); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased font-sans selection:bg-brand-sky selection:text-white">
+
+    <!-- 1. TOP ANNOUNCEMENT & URGENT CTA BAR -->
+    <aside aria-label="Clinic Status and Urgent Contact" class="bg-slate-900 text-white text-xs sm:text-sm py-2 px-4 border-b border-slate-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+            
+            <!-- Left: Location & Hours -->
+            <div class="flex items-center flex-wrap justify-center md:justify-start gap-4">
+                <div class="flex items-center gap-1.5 text-slate-300">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-sky"></i>
+                    <span>Sanjay Plaza, Post Office Rd, <strong>Wadgaon Sheri, Pune</strong></span>
+                </div>
+                <div class="hidden sm:flex items-center gap-1.5 text-emerald-400 font-medium">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 badge-pulse"></span>
+                    <span>Open Daily: 9:00 AM – 10:00 PM</span>
+                </div>
+            </div>
+
+            <!-- Right: Urgent Phone & Home Visit Badge -->
+            <div class="flex items-center gap-3">
+                <span class="bg-brand-red/90 text-white font-semibold text-[11px] px-2.5 py-0.5 rounded-full flex items-center gap-1 tracking-wide uppercase">
+                    <i data-lucide="home" class="w-3 h-3"></i> Home Visits & Online
+                </span>
+                <a href="tel:+917420933906" class="hover:text-brand-skyLight font-bold flex items-center gap-1 text-slate-100 transition-colors">
+                    <i data-lucide="phone-call" class="w-3.5 h-3.5 text-brand-green"></i>
+                    <span>+91 74209 33906</span>
+                </a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- 2. MAIN NAVIGATION HEADER -->
+    <header class="glass-nav sticky top-[37px] sm:top-[33px] z-40 border-b border-slate-200/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-brand-sky to-brand-green p-0.5 shadow-md group-hover:scale-105 transition-transform">
+                        <div class="w-full h-full bg-white rounded-[14px] flex items-center justify-center">
+                            <div class="relative">
+                                <i data-lucide="activity" class="w-6 h-6 text-brand-sky"></i>
+                                <span class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-brand-green rounded-full"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900">GURUKRUPA</span>
+                            <span class="text-xs bg-brand-skyLight text-brand-skyDark px-1.5 py-0.5 rounded font-bold uppercase">Clinic</span>
+                        </div>
+                        <p class="text-[11px] font-semibold tracking-wide text-brand-green uppercase">Advance Homoeopathy & Skin Clinic</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <nav class="hidden lg:flex items-center gap-8 font-medium text-slate-600 text-sm">
+                    <a href="#home" class="text-brand-sky font-semibold hover:text-brand-skyDark transition-colors">Home</a>
+                    <a href="#doctor" class="hover:text-brand-sky transition-colors">About Doctor</a>
+                    <a href="#services" class="hover:text-brand-sky transition-colors">Treatments & Services</a>
+                    <a href="#teleconsultation" class="hover:text-brand-sky transition-colors flex items-center gap-1">
+                        Teleconsultation <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
+                    </a>
+                    <a href="#reviews" class="hover:text-brand-sky transition-colors">Reviews</a>
+                    <a href="#location" class="hover:text-brand-sky transition-colors">Location</a>
+                </nav>
+
+                <!-- Header Actions -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="https://maps.google.com/?q=Gurukrupa+Health+Clinic+Wadgaon+Sheri+Pune" target="_blank" rel="noopener noreferrer" 
+                       class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors border border-slate-200">
+                        <i data-lucide="navigation" class="w-3.5 h-3.5 text-brand-sky"></i> Get Direction
+                    </a>
+                    <button onclick="openBookingModal('General Consultation')" 
+                            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-brand-sky to-brand-green hover:opacity-95 shadow-md shadow-brand-sky/20 transition-all transform hover:-translate-y-0.5">
+                        <i data-lucide="calendar" class="w-4 h-4"></i> Book Appointment
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Toggle Navigation Menu">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-3">
+            <a href="#home" onclick="toggleMobileMenu()" class="block py-2 text-base font-semibold text-brand-sky">Home</a>
+            <a href="#doctor" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-slate-700">About Dr. Sangam Mathapati</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-slate-700">Treatments & Services</a>
+            <a href="#teleconsultation" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-slate-700">Teleconsultation & Blood Tests</a>
+            <a href="#reviews" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-slate-700">Patient Reviews (5.0★)</a>
+            <a href="#location" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-slate-700">Clinic Location & Hours</a>
+            <div class="pt-3 flex flex-col gap-2">
+                <button onclick="openBookingModal('Mobile In-Clinic'); toggleMobileMenu()" class="w-full py-3 bg-brand-sky text-white rounded-xl font-bold flex items-center justify-center gap-2">
+                    <i data-lucide="calendar" class="w-4 h-4"></i> Book Appointment
+                </button>
+                <a href="tel:+917420933906" class="w-full py-2.5 text-center text-brand-green font-bold border border-brand-green rounded-xl">
+                    Call: +91 74209 33906
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 3. HERO BANNER SECTION -->
+        <section id="home" class="hero-pattern pt-8 pb-16 lg:pt-14 lg:pb-24 border-b border-slate-200 relative overflow-hidden">
+            <!-- Ambient Glow Shapes -->
+            <div class="absolute -top-24 -left-24 w-96 h-96 bg-brand-skyLight/50 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute top-1/2 -right-24 w-96 h-96 bg-brand-greenLight/60 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+                <div class="grid lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Left Hero Content (7 Cols) -->
+                    <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                        
+                        <!-- Top Trust Pill -->
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-sm">
+                            <div class="flex items-center text-amber-500">
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                            </div>
+                            <span class="text-xs font-bold text-slate-800">5.0 Google Rated</span>
+                            <span class="text-slate-300">|</span>
+                            <span class="text-xs font-medium text-slate-600">680+ Verified Patient Reviews</span>
+                        </div>
+
+                        <!-- Main Headline -->
+                        <h1 class="text-3xl sm:text-5xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.18]">
+                            Modern Aesthetics &amp; <span class="text-gradient">Advanced Homoeopathy</span> for Long-Term Health.
+                        </h1>
+
+                        <!-- Subtitle -->
+                        <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                            Comprehensive family wellness led by <strong>Dr. Sangam Mathapati</strong>. Integrating classical constitutional homoeopathy with advanced cosmetology, preventive healthcare, and on-demand diagnostic pathology in Wadgaon Sheri.
+                        </p>
+
+                        <!-- Quick Filter Chips / Medical Specialties -->
+                        <div class="pt-2">
+                            <p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2.5">Key Clinical Domains</p>
+                            <div class="flex flex-wrap gap-2 justify-center lg:justify-start">
+                                <a href="#services" onclick="filterServices('skin')" class="px-3 py-1.5 bg-sky-50 hover:bg-brand-sky hover:text-white text-brand-skyDark border border-sky-200/80 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5">
+                                    <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Skin &amp; Hair Clinic
+                                </a>
+                                <a href="#services" onclick="filterServices('homoeopathy')" class="px-3 py-1.5 bg-emerald-50 hover:bg-brand-green hover:text-white text-brand-greenDark border border-emerald-200/80 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5">
+                                    <i data-lucide="leaf" class="w-3.5 h-3.5"></i> Advanced Homoeopathy
+                                </a>
+                                <a href="#services" onclick="filterServices('family')" class="px-3 py-1.5 bg-red-50 hover:bg-brand-red hover:text-white text-brand-red border border-red-200/80 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5">
+                                    <i data-lucide="heart-pulse" class="w-3.5 h-3.5"></i> Family Physician
+                                </a>
+                                <a href="#services" onclick="filterServices('diagnostics')" class="px-3 py-1.5 bg-slate-100 hover:bg-slate-800 hover:text-white text-slate-700 border border-slate-200 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5">
+                                    <i data-lucide="microscope" class="w-3.5 h-3.5"></i> Pathology &amp; Diagnostics
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Hero Primary Action Buttons -->
+                        <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
+                            <button onclick="openBookingModal('In-Clinic Visit')" class="w-full sm:w-auto px-6 py-3.5 rounded-xl text-sm font-bold text-white bg-brand-sky hover:bg-brand-skyDark shadow-lg shadow-brand-sky/25 transition-all flex items-center justify-center gap-2">
+                                <i data-lucide="calendar-check" class="w-4 h-4"></i> Book In-Clinic Visit
+                            </button>
+                            <button onclick="openBookingModal('Online Teleconsultation')" class="w-full sm:w-auto px-6 py-3.5 rounded-xl text-sm font-bold text-brand-greenDark bg-emerald-100 hover:bg-emerald-200 border border-emerald-300/80 transition-all flex items-center justify-center gap-2">
+                                <i data-lucide="video" class="w-4 h-4"></i> Online Consultation
+                            </button>
+                            <a href="tel:+917420933906" class="w-full sm:w-auto px-4 py-3.5 rounded-xl text-sm font-semibold text-slate-700 bg-white border border-slate-300 hover:bg-slate-50 transition-all flex items-center justify-center gap-2">
+                                <i data-lucide="phone" class="w-4 h-4 text-brand-green"></i> Call Clinic
+                            </a>
+                        </div>
+
+                        <!-- Micro Trust Stats -->
+                        <div class="pt-4 flex items-center justify-center lg:justify-start gap-6 text-slate-500 text-xs">
+                            <div class="flex items-center gap-1.5">
+                                <i data-lucide="shield-check" class="w-4 h-4 text-brand-green"></i>
+                                <span>Zero Side-Effects Protocol</span>
+                            </div>
+                            <div class="flex items-center gap-1.5">
+                                <i data-lucide="clock" class="w-4 h-4 text-brand-sky"></i>
+                                <span>Quick 10-Min Wait Times</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Right Hero Visual & Quick Status Card (5 Cols) -->
+                    <div class="lg:col-span-5 relative">
+                        <!-- Card Wrapper -->
+                        <div class="relative mx-auto max-w-md bg-white rounded-3xl p-6 sm:p-7 shadow-elevated border border-slate-200/80">
+                            
+                            <!-- Doctor Mini Snapshot Header -->
+                            <div class="flex items-center gap-4 pb-5 border-b border-slate-100">
+                                <div class="relative">
+                                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-sky to-brand-green flex items-center justify-center text-white font-black text-2xl shadow-inner">
+                                        SM
+                                    </div>
+                                    <span class="absolute -bottom-1 -right-1 w-5 h-5 bg-emerald-500 border-2 border-white rounded-full flex items-center justify-center" title="Available Today">
+                                        <i data-lucide="check" class="w-3 h-3 text-white"></i>
+                                    </span>
+                                </div>
+                                <div>
+                                    <div class="flex items-center gap-2">
+                                        <h3 class="font-bold text-slate-900 text-base sm:text-lg">Dr. Sangam Mathapati</h3>
+                                        <span class="text-[10px] font-bold uppercase bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">Chief Doctor</span>
+                                    </div>
+                                    <p class="text-xs text-slate-500">BHMS, Advanced Cosmetology &amp; Family Care</p>
+                                    <p class="text-[11px] text-brand-sky font-semibold mt-0.5">10+ Yrs Clinical Experience</p>
+                                </div>
+                            </div>
+
+                            <!-- Live Clinic Queue Indicator -->
+                            <div class="mt-4 p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-between">
+                                <div class="flex items-center gap-2.5">
+                                    <span class="relative flex h-3 w-3">
+                                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                                        <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
+                                    </span>
+                                    <div>
+                                        <p class="text-[11px] font-medium text-slate-500">Consultation Status</p>
+                                        <p class="text-xs font-bold text-slate-800">Token Available • 9 AM – 10 PM</p>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-bold text-brand-green bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                                    Open Daily
+                                </span>
+                            </div>
+
+                            <!-- Quick Fast-Appointment Form -->
+                            <form id="hero-quick-form" onsubmit="handleHeroQuickBook(event)" class="mt-4 space-y-3">
+                                <div>
+                                    <label for="hero-patient-name" class="block text-xs font-semibold text-slate-600 mb-1">Patient Name</label>
+                                    <input type="text" id="hero-patient-name" required placeholder="Enter full name" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-sky focus:ring-1 focus:ring-brand-sky bg-slate-50/50">
+                                </div>
+                                <div>
+                                    <label for="hero-concern" class="block text-xs font-semibold text-slate-600 mb-1">Select Medical Concern</label>
+                                    <select id="hero-concern" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-sky focus:ring-1 focus:ring-brand-sky bg-slate-50/50 text-slate-700">
+                                        <option value="Skin & Hair Issues (Acne, Hairfall, PRP)">Skin &amp; Hair (Acne, Glow, Hair Fall, PRP)</option>
+                                        <option value="Chronic Homoeopathic Treatment">Chronic Ailments (Asthma, PCOD, Allergies)</option>
+                                        <option value="General Physician & Fever">General Physician (Fever, BP, Diabetes, Infection)</option>
+                                        <option value="Pathology Blood Test at Home">Pathology Lab Test (Home Sample Pickup)</option>
+                                        <option value="Video Teleconsultation">Online Video Consultation</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="w-full py-3 bg-gradient-to-r from-brand-sky to-brand-green hover:opacity-95 text-white font-bold text-xs rounded-xl shadow-md transition-all flex items-center justify-center gap-1.5">
+                                    <i data-lucide="zap" class="w-3.5 h-3.5"></i> Request Priority Slot
+                                </button>
+                            </form>
+
+                            <div class="mt-3 text-center">
+                                <a href="https://wa.me/917420933906?text=Hi%20Dr.%20Sangam,%20I%20would%20like%20to%20book%20an%20appointment%20at%20Gurukrupa%20Health%20Clinic." target="_blank" rel="noopener noreferrer" 
+                                   class="inline-flex items-center gap-1.5 text-xs text-brand-green font-bold hover:underline">
+                                    <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Or Connect via WhatsApp Instantly
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. HIGHLIGHT STATS BAR -->
+        <section aria-label="Clinic Statistics" class="bg-white py-8 border-b border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-y md:divide-y-0 md:divide-x divide-slate-100">
+                    <div class="p-2">
+                        <div class="text-3xl font-extrabold text-brand-sky">5.0 ★</div>
+                        <p class="text-xs font-semibold text-slate-500 mt-1 uppercase tracking-wider">Google Rating (680+ Reviews)</p>
+                    </div>
+                    <div class="p-2 pt-4 md:pt-2">
+                        <div class="text-3xl font-extrabold text-brand-green">15,000+</div>
+                        <p class="text-xs font-semibold text-slate-500 mt-1 uppercase tracking-wider">Happy Patients Treated</p>
+                    </div>
+                    <div class="p-2 pt-4 md:pt-2">
+                        <div class="text-3xl font-extrabold text-brand-red">100%</div>
+                        <p class="text-xs font-semibold text-slate-500 mt-1 uppercase tracking-wider">Gentle &amp; Safe Homoeopathy</p>
+                    </div>
+                    <div class="p-2 pt-4 md:pt-2">
+                        <div class="text-3xl font-extrabold text-slate-800">13 Hrs</div>
+                        <p class="text-xs font-semibold text-slate-500 mt-1 uppercase tracking-wider">Open Daily (9 AM - 10 PM)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. LEAD PRACTITIONER SHOWCASE -->
+        <section id="doctor" class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="bg-white rounded-3xl p-6 sm:p-10 lg:p-12 shadow-soft border border-slate-200/80">
+                    <div class="grid lg:grid-cols-12 gap-10 items-center">
+                        
+                        <!-- Doctor Avatar/Badge Container -->
+                        <div class="lg:col-span-5 text-center">
+                            <div class="relative mx-auto w-52 h-52 sm:w-64 sm:h-64 rounded-3xl bg-gradient-to-tr from-brand-skyLight via-white to-emerald-50 p-3 border-2 border-dashed border-brand-sky/40">
+                                <div class="w-full h-full rounded-2xl bg-gradient-to-br from-brand-skyDark to-brand-greenDark flex flex-col items-center justify-center text-white p-6 shadow-inner">
+                                    <i data-lucide="stethoscope" class="w-16 h-16 text-sky-200 mb-3"></i>
+                                    <h3 class="text-xl font-extrabold leading-tight">Dr. Sangam Mathapati</h3>
+                                    <p class="text-xs text-emerald-200 font-medium mt-1">Senior Medical Practitioner</p>
+                                    <div class="mt-3 px-3 py-1 bg-white/10 rounded-full text-[10px] tracking-wider uppercase font-semibold">
+                                        Classical &amp; Aesthetic Medicine
+                                    </div>
+                                </div>
+
+                                <div class="absolute -bottom-4 -right-2 bg-brand-red text-white text-[11px] font-bold px-3 py-1.5 rounded-xl shadow-md flex items-center gap-1">
+                                    <i data-lucide="award" class="w-3.5 h-3.5"></i> Trusted in Wadgaon Sheri
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Doctor Bio & Credentials -->
+                        <div class="lg:col-span-7 space-y-5 text-left">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-brand-greenDark text-xs font-bold">
+                                <i data-lucide="user-check" class="w-3.5 h-3.5"></i> Lead Consultant &amp; Founder
+                            </div>
+
+                            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                                Meet Dr. Sangam Mathapati
+                            </h2>
+                            <p class="text-sm font-semibold text-brand-sky">
+                                BHMS | Advanced Cosmetologist | Family Physician &amp; Chronic Care Specialist
+                            </p>
+
+                            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                                Dr. Sangam Mathapati brings a unique blend of <strong>classical homoeopathic remedies and cutting-edge aesthetic clinical practice</strong>. Dedicated to treating the root cause rather than merely suppressing symptoms, Dr. Mathapati has successfully treated thousands of chronic skin conditions, hair disorders, pediatric cases, and lifestyle ailments across Pune.
+                            </p>
+
+                            <!-- Specialization Pillars -->
+                            <div class="grid sm:grid-cols-2 gap-3.5 pt-2">
+                                <div class="p-3.5 rounded-2xl bg-sky-50/80 border border-sky-100 flex items-start gap-3">
+                                    <div class="w-8 h-8 rounded-lg bg-brand-sky text-white flex items-center justify-center shrink-0">
+                                        <i data-lucide="sparkles" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-xs text-slate-900">Aesthetic Cosmetology</h4>
+                                        <p class="text-[11px] text-slate-500 mt-0.5">PRP therapy, chemical peels, hyperpigmentation, acne scar correction.</p>
+                                    </div>
+                                </div>
+
+                                <div class="p-3.5 rounded-2xl bg-emerald-50/80 border border-emerald-100 flex items-start gap-3">
+                                    <div class="w-8 h-8 rounded-lg bg-brand-green text-white flex items-center justify-center shrink-0">
+                                        <i data-lucide="leaf" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-xs text-slate-900">Constitutional Homoeopathy</h4>
+                                        <p class="text-[11px] text-slate-500 mt-0.5">Individualized chronic care for asthma, allergies, PCOD, thyroid, and migraine.</p>
+                                    </div>
+                                </div>
+
+                                <div class="p-3.5 rounded-2xl bg-red-50/80 border border-red-100 flex items-start gap-3">
+                                    <div class="w-8 h-8 rounded-lg bg-brand-red text-white flex items-center justify-center shrink-0">
+                                        <i data-lucide="heart-pulse" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-xs text-slate-900">Family &amp; Chronic Care</h4>
+                                        <p class="text-[11px] text-slate-500 mt-0.5">Hypertension, type-2 diabetes management, pediatric health, and seasonal fever.</p>
+                                    </div>
+                                </div>
+
+                                <div class="p-3.5 rounded-2xl bg-slate-100 border border-slate-200 flex items-start gap-3">
+                                    <div class="w-8 h-8 rounded-lg bg-slate-800 text-white flex items-center justify-center shrink-0">
+                                        <i data-lucide="clipboard-check" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-xs text-slate-900">Evidence-Based Diagnostics</h4>
+                                        <p class="text-[11px] text-slate-500 mt-0.5">Accurate pathology screening, blood work, &amp; home collection support.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Doctor CTA -->
+                            <div class="pt-2 flex flex-wrap items-center gap-3">
+                                <button onclick="openBookingModal('Doctor Consultation with Dr. Sangam')" class="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-slate-900 hover:bg-slate-800 transition-colors flex items-center gap-2">
+                                    <i data-lucide="calendar" class="w-4 h-4 text-brand-sky"></i> Book Consult with Dr. Sangam
+                                </button>
+                                <span class="text-xs text-slate-500 font-medium">📍 Available In-Clinic at Wadgaon Sheri (Mon–Sun)</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 6. CATEGORIZED SERVICE GRID (FILTERABLE TABS) -->
+        <section id="services" class="py-16 sm:py-20 bg-white border-b border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto space-y-3 mb-10">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-brand-green bg-emerald-50 px-3 py-1 rounded-full">
+                        Holistic Healthcare Services
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                        Specialized Treatments Tailored for You
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base">
+                        Select a clinical category below to explore advanced homoeopathy treatments, medical cosmetology procedures, family medicine, and diagnostics.
+                    </p>
+                </div>
+
+                <!-- Filter Tabs -->
+                <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10">
+                    <button onclick="filterServices('all')" id="tab-all" class="service-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-white shadow-sm transition-all">
+                        All Specialties
+                    </button>
+                    <button onclick="filterServices('skin')" id="tab-skin" class="service-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all flex items-center gap-1.5">
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-sky"></i> Skin, Hair &amp; Aesthetics
+                    </button>
+                    <button onclick="filterServices('homoeopathy')" id="tab-homoeopathy" class="service-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all flex items-center gap-1.5">
+                        <i data-lucide="leaf" class="w-3.5 h-3.5 text-brand-green"></i> Advanced Homoeopathy
+                    </button>
+                    <button onclick="filterServices('family')" id="tab-family" class="service-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all flex items-center gap-1.5">
+                        <i data-lucide="heart-pulse" class="w-3.5 h-3.5 text-brand-red"></i> Family Physician &amp; General
+                    </button>
+                    <button onclick="filterServices('diagnostics')" id="tab-diagnostics" class="service-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all flex items-center gap-1.5">
+                        <i data-lucide="microscope" class="w-3.5 h-3.5 text-purple-600"></i> Pathology &amp; Lab Tests
+                    </button>
+                </div>
+
+                <!-- Services Grid -->
+                <div id="services-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    
+                    <!-- Card 1: Skin & Hair - PRP Therapy -->
+                    <div class="service-card skin bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-elevated transition-all flex flex-col justify-between group">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-sky-50 text-brand-sky flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <i data-lucide="syringe" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-brand-sky bg-sky-50 px-2.5 py-0.5 rounded-md">Aesthetic Procedure</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-2">PRP &amp; Hair Loss Treatment</h3>
+                            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                                Platelet-Rich Plasma (PRP) therapy to stimulate hair follicle regrowth, reduce thinning, treat alopecia and stubborn dandruff.
+                            </p>
+                            <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+                                <li class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-green"></i> Natural hair regrowth stimulation</li>
+                                <li class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-green"></i> Non-surgical aesthetic session</li>
+                            </ul>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <button onclick="openBookingModal('PRP & Hair Loss Treatment')" class="text-xs font-bold text-brand-sky hover:text-brand-skyDark flex items-center gap-1">
+                                Book Session <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
+                            <span class="text-[11px] font-semibold text-slate-400">Clinic Procedure</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Skin & Hair - Acne & Peels -->
+                    <div class="service-card skin bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-elevated transition-all flex flex-col justify-between group">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-sky-50 text-brand-sky flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <i data-lucide="sparkle" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-brand-sky bg-sky-50 px-2.5 py-0.5 rounded-md">Cosmetology</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-2">Acne, Scars &amp; Chemical Peels</h3>
+                            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                                Clinical grade chemical peeling, dark circle removal, active acne control, melasma reduction, and skin glow rejuvenation.
+                            </p>
+                            <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+                                <li class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-green"></i> Deep pigmentation clearance</li>
+                                <li class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-green"></i> Customized according to skin type</li>
+                            </ul>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <button onclick="openBookingModal('Acne & Chemical Peel Treatment')" class="text-xs font-bold text-brand-sky hover:text-brand-skyDark flex items-center gap-1">
+                                Book Session <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
+                            <span class="text-[11px] font-semibold text-slate-400">Clinic Procedure</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Homoeopathy - Chronic Allergies & Asthma -->
+                    <div class="service-card homoeopathy bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-elevated transition-all flex flex-col justify-between group">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-emerald-50 text-brand-green flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <i data-lucide="wind" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-brand-greenDark bg-emerald-50 px-2.5 py-0.5 rounded-md">Advanced Homoeopathy</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-2">Allergies, Asthma &amp; Sinusitis</h3>
+                            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                                Constitutional homoeopathic therapy designed to enhance respiratory immunity and stop recurrent sneezing, cold, bronchitis, and wheezing.
+                            </p>
+                            <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+                                <li class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-green"></i> 100% natural, non-habit forming</li>
+                                <li class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-green"></i> Safe for pediatric &amp; geriatric patients</li>
+                            </ul>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <button onclick="openBookingModal('Allergy & Asthma Homoeopathy')" class="text-xs font-bold text-brand-green hover:text-brand-greenDark flex items-center gap-1">
+                                Book Consultation <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
+                            <span class="text-[11px] font-semibold text-slate-400">Constitutional Plan</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Homoeopathy - PCOD, Thyroid & Hormones -->
+                    <div class="service-card homoeopathy bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-elevated transition-all flex flex-col justify-between group">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-emerald-50 text-brand-green flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <i data-lucide="dna" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-brand-greenDark bg-emerald-50 px-2.5 py-0.5 rounded-md">Women's Health</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-2">PCOD, PCOS &amp; Thyroid Care</h3>
+                            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                                Gentle hormonal balancing remedies for irregular menstrual cycles, ovarian cysts, weight gain, hypothyroid, and related hair thinning.
+                            </p>
+                            <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+                                <li class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-green"></i> Targets underlying endocrine roots</li>
+                                <li class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-green"></i> Zero synthetic steroid dependence</li>
+                            </ul>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <button onclick="openBookingModal('PCOD & Thyroid Care')" class="text-xs font-bold text-brand-green hover:text-brand-greenDark flex items-center gap-1">
+                                Book Consultation <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
+                            <span class="text-[11px] font-semibold text-slate-400">In-Clinic / Online</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Family Physician - Diabetes & General Care -->
+                    <div class="service-card family bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-elevated transition-all flex flex-col justify-between group">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-red-50 text-brand-red flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <i data-lucide="heart" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-brand-red bg-red-50 px-2.5 py-0.5 rounded-md">Family Physician</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-2">Fever, Diabetes &amp; BP Control</h3>
+                            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                                Everyday medical support for viral fevers, seasonal infections, chronic hypertension, lifestyle diabetes tracking, and routine health checks.
+                            </p>
+                            <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+                                <li class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-green"></i> Immediate symptomatic assessment</li>
+                                <li class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-green"></i> Long-term vitals monitoring</li>
+                            </ul>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <button onclick="openBookingModal('Family Medicine & Fever')" class="text-xs font-bold text-brand-red hover:underline flex items-center gap-1">
+                                Walk-in / Consult <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
+                            <span class="text-[11px] font-semibold text-slate-400">Daily 9 AM-10 PM</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Diagnostics - Home Sample Collection -->
+                    <div class="service-card diagnostics bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-elevated transition-all flex flex-col justify-between group">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <i data-lucide="flask-conical" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-purple-700 bg-purple-50 px-2.5 py-0.5 rounded-md">Lab Diagnostics</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-2">Pathology &amp; Home Blood Tests</h3>
+                            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                                Complete blood counts (CBC), lipid profile, liver &amp; kidney function tests, thyroid profile with hassle-free home phlebotomy in Pune.
+                            </p>
+                            <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+                                <li class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-green"></i> Certified phlebotomist doorstep pickup</li>
+                                <li class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-green"></i> WhatsApp digital test reports</li>
+                            </ul>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <button onclick="openBookingModal('Diagnostic Home Blood Test')" class="text-xs font-bold text-purple-600 hover:text-purple-800 flex items-center gap-1">
+                                Book Home Pickup <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
+                            <span class="text-[11px] font-semibold text-slate-400">Doorstep Wadgaon Sheri</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 7. 4-STEP TELECONSULTATION & DIAGNOSTICS WORKFLOW -->
+        <section id="teleconsultation" class="py-16 sm:py-20 bg-slate-900 text-white relative overflow-hidden">
+            <!-- Background Glow -->
+            <div class="absolute -bottom-20 -right-20 w-80 h-80 bg-brand-sky/20 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+                
+                <div class="text-center max-w-3xl mx-auto space-y-3 mb-14">
+                    <span class="text-xs font-bold uppercase tracking-widest text-emerald-400 bg-emerald-950/80 border border-emerald-800 px-3 py-1 rounded-full">
+                        Virtual Healthcare &amp; Doorstep Care
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+                        How Teleconsultation &amp; Home Diagnostics Work
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base">
+                        Get expert doctor advice or certified blood tests from the comfort of your home in 4 streamlined steps.
+                    </p>
+                </div>
+
+                <!-- 4 Steps Grid -->
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    
+                    <!-- Step 1 -->
+                    <div class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-6 relative hover:border-brand-sky transition-colors">
+                        <div class="text-4xl font-black text-slate-700 mb-4">01</div>
+                        <div class="w-10 h-10 rounded-xl bg-brand-sky/20 text-brand-sky flex items-center justify-center mb-3">
+                            <i data-lucide="calendar" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-white">Book Slot / Home Visit</h3>
+                        <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+                            Choose your preferred time slot for an HD Video Consultation or schedule a phlebotomist for home blood collection.
+                        </p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-6 relative hover:border-brand-green transition-colors">
+                        <div class="text-4xl font-black text-slate-700 mb-4">02</div>
+                        <div class="w-10 h-10 rounded-xl bg-brand-green/20 text-brand-green flex items-center justify-center mb-3">
+                            <i data-lucide="file-text" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-white">Share Symptoms</h3>
+                        <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+                            Upload your previous medical records, past prescriptions, or skin photos securely via WhatsApp before the doctor call.
+                        </p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-6 relative hover:border-brand-red transition-colors">
+                        <div class="text-4xl font-black text-slate-700 mb-4">03</div>
+                        <div class="w-10 h-10 rounded-xl bg-brand-red/20 text-brand-red flex items-center justify-center mb-3">
+                            <i data-lucide="video" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-white">Consult Dr. Sangam</h3>
+                        <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+                            Join a 1-on-1 confidential video call with Dr. Sangam Mathapati for detailed clinical assessment and root-cause analysis.
+                        </p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-6 relative hover:border-emerald-400 transition-colors">
+                        <div class="text-4xl font-black text-slate-700 mb-4">04</div>
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-3">
+                            <i data-lucide="package-check" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-white">Rx &amp; Medicine Delivery</h3>
+                        <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+                            Receive digital prescriptions and test reports instantly on WhatsApp, with door delivery of homoeopathic remedies available.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Callout Banner -->
+                <div class="mt-12 bg-gradient-to-r from-brand-sky/20 to-brand-green/20 border border-sky-500/30 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+                    <div>
+                        <h3 class="text-lg font-bold text-white">Need an urgent video consult or home blood test today?</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 mt-1">Our medical team assists you instantly over WhatsApp or phone call.</p>
+                    </div>
+                    <div class="flex items-center gap-3 shrink-0">
+                        <button onclick="openBookingModal('Online Video Consultation')" class="px-5 py-3 rounded-xl bg-brand-sky hover:bg-brand-skyDark text-white text-xs font-bold transition-all shadow-md">
+                            Start Teleconsult Now
+                        </button>
+                        <a href="https://wa.me/917420933906?text=Hi%20Gurukrupa%20Clinic,%20I%20want%20to%20book%20a%20teleconsultation" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-all flex items-center gap-1.5">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp Us
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 8. PATIENT SOCIAL PROOF / REVIEWS SECTION -->
+        <section id="reviews" class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Header -->
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                    <div>
+                        <div class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-600 bg-amber-50 px-3 py-1 rounded-full mb-2">
+                            <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i> Verified Patient Reviews
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                            Trusted by 15,000+ Pune Residents
+                        </h2>
+                        <p class="text-slate-600 text-sm mt-1">Read unfiltered experiences from our patients in Wadgaon Sheri &amp; beyond.</p>
+                    </div>
+                    
+                    <!-- Google Rating Card -->
+                    <div class="bg-white px-5 py-3 rounded-2xl border border-slate-200 shadow-sm flex items-center gap-4 shrink-0">
+                        <div class="w-10 h-10 rounded-xl bg-red-50 text-brand-red flex items-center justify-center font-black text-xl">
+                            G
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-1">
+                                <span class="font-extrabold text-slate-900 text-base">5.0 / 5.0</span>
+                                <div class="flex text-amber-400 text-xs">★★★★★</div>
+                            </div>
+                            <p class="text-[11px] text-slate-500 font-medium">Based on 680+ Google Reviews</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Cards Grid -->
+                <div class="grid md:grid-cols-3 gap-6">
+                    
+                    <!-- Review 1: Skin / PRP -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="flex text-amber-400 text-sm">★★★★★</div>
+                                <span class="text-[10px] font-bold text-slate-400 uppercase">2 Weeks Ago</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 italic leading-relaxed">
+                                "I took PRP and acne peel treatments under Dr. Sangam Mathapati. Within 3 sessions, my severe hair fall stopped and skin texture has completely cleared up. Truly the best skin clinic in Wadgaon Sheri!"
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-full bg-brand-skyLight text-brand-skyDark font-bold text-xs flex items-center justify-center">
+                                PS
+                            </div>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-900">Pooja Shinde</h4>
+                                <p class="text-[10px] text-slate-500">PRP &amp; Cosmetology Patient</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2: Chronic Homoeopathy -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="flex text-amber-400 text-sm">★★★★★</div>
+                                <span class="text-[10px] font-bold text-slate-400 uppercase">1 Month Ago</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 italic leading-relaxed">
+                                "My 7-year-old son suffered from chronic dust allergy and wheezing every winter. Dr. Sangam’s homoeopathic treatment gave permanent relief without any inhaler dependency. Very patient and humble doctor."
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs flex items-center justify-center">
+                                RK
+                            </div>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-900">Rahul Kulkarni</h4>
+                                <p class="text-[10px] text-slate-500">Allergy &amp; Pediatric Care</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3: Family Physician & Convenience -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="flex text-amber-400 text-sm">★★★★★</div>
+                                <span class="text-[10px] font-bold text-slate-400 uppercase">3 Weeks Ago</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 italic leading-relaxed">
+                                "The clinic is open late till 10 PM which is a lifesaver for working professionals. Clean clinic, accurate diagnosis for my viral fever, and they even arranged home blood collection the next morning."
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-full bg-rose-100 text-rose-800 font-bold text-xs flex items-center justify-center">
+                                AM
+                            </div>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-900">Aniket More</h4>
+                                <p class="text-[10px] text-slate-500">Family Care &amp; Diagnostics</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 9. INTERACTIVE CONTACT, TIMINGS & LOCATION SECTION -->
+        <section id="location" class="py-16 sm:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="grid lg:grid-cols-12 gap-10 items-start">
+                    
+                    <!-- Left: Clinic Details & Schedule (5 Cols) -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-brand-sky bg-sky-50 px-3 py-1 rounded-full">
+                                Visit Our Clinic
+                            </span>
+                            <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight mt-2">
+                                Gurukrupa Health Clinic
+                            </h2>
+                            <p class="text-slate-600 text-sm mt-1">Advance Homoeopathy &amp; Skin Clinic | Family Physician</p>
+                        </div>
+
+                        <!-- Address & Direct Buttons -->
+                        <div class="space-y-4 text-sm text-slate-700">
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-sky-50 text-brand-sky flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-slate-900">Clinic Address</p>
+                                    <p class="text-xs text-slate-600 mt-0.5">Sanjay Plaza, Post Office Road, Wadgaon Sheri, Pune, Maharashtra 411014</p>
+                                    <a href="https://maps.google.com/?q=Gurukrupa+Health+Clinic+Wadgaon+Sheri+Pune" target="_blank" rel="noopener noreferrer" 
+                                       class="inline-flex items-center gap-1 text-xs font-bold text-brand-sky hover:underline mt-1">
+                                        Open in Google Maps <i data-lucide="external-link" class="w-3 h-3"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-emerald-50 text-brand-green flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="phone" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-slate-900">Direct Consultation Lines</p>
+                                    <p class="text-xs text-slate-600 mt-0.5 font-mono">+91 74209 33906</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-red-50 text-brand-red flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="clock" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-slate-900">Operating Schedule</p>
+                                    <p class="text-xs text-slate-600 mt-0.5">Monday to Sunday (Open All 7 Days)</p>
+                                    <p class="text-xs font-bold text-emerald-600 mt-0.5">9:00 AM – 10:00 PM (Continuous)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Schedule Table -->
+                        <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                            <h4 class="text-xs font-bold text-slate-900 uppercase tracking-wide mb-3 flex items-center gap-1.5">
+                                <i data-lucide="calendar" class="w-3.5 h-3.5 text-brand-sky"></i> Weekly Consultation Hours
+                            </h4>
+                            <div class="space-y-1.5 text-xs">
+                                <div class="flex justify-between text-slate-600 py-1 border-b border-slate-200/60">
+                                    <span class="font-medium">Monday – Saturday</span>
+                                    <span class="font-bold text-slate-800">9:00 AM – 10:00 PM</span>
+                                </div>
+                                <div class="flex justify-between text-slate-600 py-1 border-b border-slate-200/60">
+                                    <span class="font-medium">Sunday</span>
+                                    <span class="font-bold text-emerald-600">9:00 AM – 10:00 PM (Open)</span>
+                                </div>
+                                <div class="flex justify-between text-slate-600 py-1">
+                                    <span class="font-medium">Emergency / Home Visit</span>
+                                    <span class="font-bold text-brand-red">On Prior Request</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Right: Appointment Request & Map Card (7 Cols) -->
+                    <div class="lg:col-span-7 space-y-6">
+                        
+                        <!-- Interactive Appointment Booking Form -->
+                        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-soft">
+                            <div class="flex items-center justify-between pb-4 border-b border-slate-100 mb-5">
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-900">Quick Appointment &amp; Home Visit Request</h3>
+                                    <p class="text-xs text-slate-500">Fill in your details for confirmed token slot</p>
+                                </div>
+                                <span class="text-xs bg-brand-skyLight text-brand-skyDark px-2.5 py-1 rounded-lg font-bold">Instant SMS Confirmation</span>
+                            </div>
+
+                            <form id="main-booking-form" onsubmit="handleMainAppointment(event)" class="space-y-4">
+                                <div class="grid sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="main-patient-name" class="block text-xs font-semibold text-slate-700 mb-1">Full Patient Name *</label>
+                                        <input type="text" id="main-patient-name" required placeholder="e.g. Ramesh Patil" 
+                                               class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-sky bg-slate-50/50">
+                                    </div>
+                                    <div>
+                                        <label for="main-patient-phone" class="block text-xs font-semibold text-slate-700 mb-1">Mobile / WhatsApp Number *</label>
+                                        <input type="tel" id="main-patient-phone" required placeholder="+91 98765 43210" 
+                                               class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-sky bg-slate-50/50">
+                                    </div>
+                                </div>
+
+                                <div class="grid sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="main-service-type" class="block text-xs font-semibold text-slate-700 mb-1">Consultation Mode *</label>
+                                        <select id="main-service-type" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-sky bg-slate-50/50 text-slate-700">
+                                            <option value="In-Clinic Wadgaon Sheri Visit">In-Clinic Visit (Wadgaon Sheri)</option>
+                                            <option value="Online Video Teleconsultation">Online Video Teleconsultation</option>
+                                            <option value="Home Blood Sample Collection">Home Blood Sample Collection</option>
+                                            <option value="Home Doctor Visit Request">Home Doctor Visit Request</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label for="main-preferred-time" class="block text-xs font-semibold text-slate-700 mb-1">Preferred Time Slot *</label>
+                                        <select id="main-preferred-time" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-sky bg-slate-50/50 text-slate-700">
+                                            <option value="Morning (9:00 AM - 1:00 PM)">Morning (9:00 AM – 1:00 PM)</option>
+                                            <option value="Afternoon (1:00 PM - 5:00 PM)">Afternoon (1:00 PM – 5:00 PM)</option>
+                                            <option value="Evening (5:00 PM - 10:00 PM)">Evening (5:00 PM – 10:00 PM)</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="main-symptoms" class="block text-xs font-semibold text-slate-700 mb-1">Symptoms or Special Requests (Optional)</label>
+                                    <textarea id="main-symptoms" rows="2" placeholder="Briefly describe health concern (e.g. hair fall, allergy, fever, skin spots)" 
+                                              class="w-full text-xs px-3.5 py-2 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-sky bg-slate-50/50"></textarea>
+                                </div>
+
+                                <button type="submit" class="w-full py-3.5 bg-brand-sky hover:bg-brand-skyDark text-white font-bold text-xs rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+                                    <i data-lucide="check-circle" class="w-4 h-4"></i> Confirm Appointment Booking
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Embedded Styled Map Widget Frame -->
+                        <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100 p-2">
+                            <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-slate-200 flex items-center justify-center">
+                                <iframe 
+                                    title="Gurukrupa Health Clinic Location Map"
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.261317327889!2d73.9213567!3d18.5622359!2m3!1f0!2f0!3f0!3m2!1i1024!2f768!4f13.1!3m3!1m2!1s0x3bc2c147b8b3a3ab%3A0x86708b73f8b031c1!2sWadgaon%20Sheri%2C%20Pune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                                    class="w-full h-full border-0" 
+                                    loading="lazy" 
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
+                                <div class="absolute bottom-2 left-2 bg-white/95 backdrop-blur px-3 py-1 rounded-lg text-[11px] font-bold text-slate-800 shadow">
+                                    📍 Sanjay Plaza, Wadgaon Sheri, Pune
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- 10. FOOTER -->
+    <footer class="bg-slate-900 text-slate-300 pt-16 pb-24 sm:pb-12 border-t border-slate-800 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+                
+                <!-- Col 1: Clinic Bio -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                        <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-brand-sky to-brand-green flex items-center justify-center text-white font-black text-sm">
+                            G
+                        </div>
+                        <span class="text-lg font-bold text-white tracking-tight">Gurukrupa Health Clinic</span>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed">
+                        Advance Homoeopathy &amp; Skin Clinic | Family Physician under the guidance of Dr. Sangam Mathapati. Serving Wadgaon Sheri and greater Pune with compassion, science, and care.
+                    </p>
+                    <div class="flex items-center gap-3 pt-1">
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-brand-sky flex items-center justify-center text-white transition-colors" title="Instagram">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-brand-sky flex items-center justify-center text-white transition-colors" title="Facebook">
+                            <i data-lucide="facebook" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://wa.me/917420933906" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-brand-green flex items-center justify-center text-white transition-colors" title="WhatsApp">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                    <p class="text-slate-500 text-[11px]">Social Tag: <span class="text-brand-sky">@gurukrupahealthclinic</span></p>
+                </div>
+
+                <!-- Col 2: Treatments Quick Links -->
+                <div class="space-y-3">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">Clinical Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" onclick="filterServices('skin')" class="hover:text-brand-sky transition-colors">PRP Hair Fall Treatment</a></li>
+                        <li><a href="#services" onclick="filterServices('skin')" class="hover:text-brand-sky transition-colors">Acne &amp; Chemical Peeling</a></li>
+                        <li><a href="#services" onclick="filterServices('homoeopathy')" class="hover:text-brand-sky transition-colors">Chronic Allergies &amp; Asthma</a></li>
+                        <li><a href="#services" onclick="filterServices('homoeopathy')" class="hover:text-brand-sky transition-colors">PCOD, PCOS &amp; Thyroid Care</a></li>
+                        <li><a href="#services" onclick="filterServices('family')" class="hover:text-brand-sky transition-colors">Family Physician &amp; Fever Care</a></li>
+                        <li><a href="#services" onclick="filterServices('diagnostics')" class="hover:text-brand-sky transition-colors">Diagnostic Blood Tests at Home</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Quick Clinic Navigation -->
+                <div class="space-y-3">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">Patient Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#doctor" class="hover:text-brand-sky transition-colors">About Dr. Sangam Mathapati</a></li>
+                        <li><a href="#teleconsultation" class="hover:text-brand-sky transition-colors">Teleconsultation Guide</a></li>
+                        <li><a href="#reviews" class="hover:text-brand-sky transition-colors">5.0 Star Google Reviews</a></li>
+                        <li><a href="#location" class="hover:text-brand-sky transition-colors">Wadgaon Sheri Clinic Route</a></li>
+                        <li><button onclick="openBookingModal('General Booking')" class="text-brand-sky font-semibold hover:underline">Book Priority Token</button></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Reach Us -->
+                <div class="space-y-3">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">Clinic Contacts</h4>
+                    <p class="text-slate-400">
+                        📍 Sanjay Plaza, Post Office Road, Wadgaon Sheri, Pune - 411014
+                    </p>
+                    <p class="text-slate-200 font-bold">
+                        📞 Phone: <a href="tel:+917420933906" class="hover:text-brand-sky">+91 74209 33906</a>
+                    </p>
+                    <p class="text-emerald-400 font-semibold">
+                        ⏰ Mon - Sun: 9:00 AM – 10:00 PM
+                    </p>
+                    <div class="pt-2">
+                        <span class="inline-block px-3 py-1 bg-slate-800 text-slate-300 rounded text-[11px] border border-slate-700">
+                            Cashless UPI / Cash / Online Accepted
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom Disclaimer & Copyright -->
+            <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-slate-500 text-[11px]">
+                <p>© <span id="current-year"></span> Gurukrupa Health Clinic. All Rights Reserved. Lead Doctor: Dr. Sangam Mathapati.</p>
+                <p>Medical Disclaimer: Consultations &amp; treatments are individual-specific.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 11. MOBILE BOTTOM STICKY BAR (FAST ACTION) -->
+    <div class="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur border-t border-slate-200 p-2.5 sm:hidden flex items-center justify-between gap-2 shadow-2xl">
+        <a href="tel:+917420933906" class="flex-1 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 border border-slate-300">
+            <i data-lucide="phone-call" class="w-3.5 h-3.5 text-brand-green"></i> Call Clinic
+        </a>
+        <a href="https://wa.me/917420933906?text=Hi%20Gurukrupa%20Clinic,%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-bold text-xs flex items-center justify-center gap-1.5">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> WhatsApp
+        </a>
+        <button onclick="openBookingModal('Mobile Sticky Bar')" class="flex-1 py-2.5 bg-brand-sky hover:bg-brand-skyDark text-white rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 shadow">
+            <i data-lucide="calendar" class="w-3.5 h-3.5"></i> Book Slot
+        </button>
+    </div>
+
+    <!-- 12. APPOINTMENT MODAL (POPUP) -->
+    <div id="booking-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative border border-slate-200 animate-in fade-in zoom-in duration-200">
+            
+            <button onclick="closeBookingModal()" class="absolute top-5 right-5 text-slate-400 hover:text-slate-700 p-1.5 rounded-full hover:bg-slate-100" aria-label="Close Modal">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="text-left mb-5">
+                <span class="text-[11px] font-bold text-brand-green bg-emerald-50 px-2.5 py-1 rounded-full uppercase">Gurukrupa Clinic Wadgaon Sheri</span>
+                <h3 class="text-xl font-extrabold text-slate-900 mt-1">Book Consultation Slot</h3>
+                <p id="modal-service-badge" class="text-xs text-brand-sky font-medium mt-0.5">Selected: General Consultation</p>
+            </div>
+
+            <form id="modal-form" onsubmit="handleModalSubmit(event)" class="space-y-3.5">
+                <div>
+                    <label for="modal-name" class="block text-xs font-semibold text-slate-700 mb-1">Patient Full Name *</label>
+                    <input type="text" id="modal-name" required placeholder="Enter full name" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-sky bg-slate-50">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label for="modal-phone" class="block text-xs font-semibold text-slate-700 mb-1">Phone Number *</label>
+                        <input type="tel" id="modal-phone" required placeholder="+91 74209 33906" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-sky bg-slate-50">
+                    </div>
+                    <div>
+                        <label for="modal-type" class="block text-xs font-semibold text-slate-700 mb-1">Visit Type *</label>
+                        <select id="modal-type" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-sky bg-slate-50 text-slate-700">
+                            <option value="In-Clinic Visit">In-Clinic Visit</option>
+                            <option value="Video Teleconsultation">Video Consult</option>
+                            <option value="Home Blood Collection">Home Blood Sample</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="modal-date" class="block text-xs font-semibold text-slate-700 mb-1">Preferred Date &amp; Shift</label>
+                    <div class="grid grid-cols-2 gap-3">
+                        <input type="date" id="modal-date" required class="w-full text-xs px-3 py-2 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-sky bg-slate-50">
+                        <select id="modal-shift" class="w-full text-xs px-3 py-2 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-sky bg-slate-50 text-slate-700">
+                            <option value="Morning Shift (9AM - 1PM)">Morning (9 AM - 1 PM)</option>
+                            <option value="Evening Shift (5PM - 10PM)">Evening (5 PM - 10 PM)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full py-3 bg-gradient-to-r from-brand-sky to-brand-green hover:opacity-95 text-white font-bold text-xs rounded-xl shadow-md transition-all flex items-center justify-center gap-1.5 mt-2">
+                    <i data-lucide="check" class="w-4 h-4"></i> Confirm Booking Request
+                </button>
+            </form>
+
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500">
+                <span class="flex items-center gap-1 text-emerald-600 font-semibold"><i data-lucide="lock" class="w-3 h-3"></i> 100% Confidential</span>
+                <span>Direct Call: +91 74209 33906</span>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 13. TOAST NOTIFICATION CONTAINER -->
+    <div id="toast" class="fixed top-20 right-4 z-50 bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-700 text-xs flex items-center gap-3 transform translate-y-[-150%] transition-transform duration-300">
+        <div class="w-6 h-6 rounded-full bg-brand-green text-white flex items-center justify-center shrink-0">
+            <i data-lucide="check" class="w-3.5 h-3.5"></i>
+        </div>
+        <div>
+            <p id="toast-title" class="font-bold text-slate-100">Booking Request Received!</p>
+            <p id="toast-message" class="text-slate-400 text-[11px]">Dr. Sangam's clinic desk will contact you shortly.</p>
+        </div>
+    </div>
+
+    <!-- SCRIPT SECTION -->
+    <script>
+        // Initialize Lucide Icons
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+            
+            // Set default date picker to today
+            const today = new Date().toISOString().split('T')[0];
+            const modalDateInput = document.getElementById('modal-date');
+            if (modalDateInput) modalDateInput.value = today;
+        });
+
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Service Tab Filtering
+        function filterServices(category) {
+            const cards = document.querySelectorAll('.service-card');
+            const buttons = document.querySelectorAll('.service-tab-btn');
+
+            // Reset tab styles
+            buttons.forEach(btn => {
+                btn.className = 'service-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all flex items-center gap-1.5';
+            });
+
+            // Activate current tab button
+            const activeBtn = document.getElementById(`tab-${category}`);
+            if (activeBtn) {
+                activeBtn.className = 'service-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-white shadow-sm transition-all flex items-center gap-1.5';
+            }
+
+            // Show / Hide cards
+            cards.forEach(card => {
+                if (category === 'all' || card.classList.contains(category)) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Booking Modal Handlers
+        let selectedServiceName = "General Consultation";
+
+        function openBookingModal(serviceName = "General Consultation") {
+            selectedServiceName = serviceName;
+            document.getElementById('modal-service-badge').textContent = `Selected: ${serviceName}`;
+            document.getElementById('booking-modal').classList.remove('hidden');
+        }
+
+        function closeBookingModal() {
+            document.getElementById('booking-modal').classList.add('hidden');
+        }
+
+        // Close on backdrop click
+        document.getElementById('booking-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeBookingModal();
+            }
+        });
+
+        // Toast Notification Trigger
+        function showToast(title, message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-message').textContent = message;
+            
+            toast.classList.remove('translate-y-[-150%]');
+            toast.classList.add('translate-y-0');
+
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0');
+                toast.classList.add('translate-y-[-150%]');
+            }, 4500);
+        }
+
+        // Modal Form Submission
+        function handleModalSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('modal-name').value;
+            const phone = document.getElementById('modal-phone').value;
+            const visitType = document.getElementById('modal-type').value;
+
+            closeBookingModal();
+            showToast(
+                `Appointment Requested for ${name}!`,
+                `Slot confirmed for ${visitType} (${selectedServiceName}). Clinic desk will call ${phone}.`
+            );
+            e.target.reset();
+        }
+
+        // Hero Quick Form Submission
+        function handleHeroQuickBook(e) {
+            e.preventDefault();
+            const name = document.getElementById('hero-patient-name').value;
+            const concern = document.getElementById('hero-concern').value;
+
+            showToast(
+                `Priority Slot Reserved for ${name}!`,
+                `Concern: ${concern}. Our reception desk is preparing your token at Wadgaon Sheri.`
+            );
+            e.target.reset();
+        }
+
+        // Main Bottom Appointment Form Submission
+        function handleMainAppointment(e) {
+            e.preventDefault();
+            const name = document.getElementById('main-patient-name').value;
+            const phone = document.getElementById('main-patient-phone').value;
+            const mode = document.getElementById('main-service-type').value;
+
+            showToast(
+                `Thank You, ${name}!`,
+                `Your appointment request for ${mode} is logged. We will contact ${phone} shortly.`
+            );
+            e.target.reset();
+        }
+    </script>
+</body>
+</html>
